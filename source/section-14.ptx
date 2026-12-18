@@ -55,7 +55,7 @@
 </figure>
 <figure>
     <caption>Desmos 3D Example</caption>
-      <image source="desmos3dexample.png" width="100%">
+      <image source="desmos3dexample.PNG" width="100%">
         <description>
         <p>
         a three dimensional plot of e to the quantity negative x squared minus y squared minus e to the quantity minus one minus x squared minus one minus y squared
@@ -66,7 +66,7 @@
 </figure>
 <figure>
     <caption>CalcPlot3D Example</caption>
-      <image source="calcplot3dexample.png" width="100%">
+      <image source="calcplot3dexample.PNG" width="100%">
         <description>
         <p>
         a three dimensional plot of e to the quantity negative x squared minus y squared minus e to the quantity minus one minus x squared minus one minus y squared
@@ -151,12 +151,7 @@
   descent or accent is measured be the derivative (instantaneous rate of change). This can be different in different directions. It is natural to look at the derivative
   in the <m>x</m> and <m>y-</m>directions, we can form a derivative in any direction. We will see how to do this in a future section.
 </p>
-<paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on multi-variable functions
-    </p>
-  </paragraphs>
+
   <paragraphs>
     <title>Just for Fun</title>
     <p>
@@ -261,11 +256,6 @@
         different results from different "sides" then the limit does not exist! Try graphing this to explore what is happening at the origin for this function.
       </p>
     </example>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on limits of multi-variable functions.
-    </p>
-  </paragraphs>
+    
    </subsection>
 </section>

@@ -4,7 +4,7 @@
   <introduction>
     <p>
       We saw in the last section one way to with vectors is scalar multiplication. When you multiply a scalar times a vector the result is a rescaled vector. A second way 
-      to multiply vectors is the <m>dot product</m>. Here we will multiply two vectors in such a way that the result will be a scalar.
+      to multiply vectors is the <em>dot product</em>. Here we will multiply two vectors in such a way that the result will be a scalar.
     </p>
   </introduction>
   <objectives>
@@ -218,12 +218,7 @@
   </p>
   
 </example>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on dot products
-    </p>
-  </paragraphs>
+  
   </subsection>
   
 </section>

@@ -112,12 +112,7 @@
     <caption>Double Integrals (25 minutes)</caption>
     <video youtube="BJ_0FURo9RE"/>
   </figure>
-  <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on double integrals.
-    </p>
-  </paragraphs>
+
   </subsection>
   
   <subsection xml:id="subsec-iterated-integrals">
@@ -206,11 +201,6 @@
       <caption>An iterated integral example (9 minutes)</caption>
       <video youtube="IO080wDQq8U"/>
     </figure>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on double integrals.
-    </p>
-  </paragraphs>
+    
   </subsection>
 </section>

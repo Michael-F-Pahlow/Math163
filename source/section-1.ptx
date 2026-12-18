@@ -78,7 +78,7 @@
       Here is another example with exponential factors.
     </p>
       <example>
-      <title>Example: An Sequence with Exponentials</title>
+      <title>Example: A Sequence with Exponents</title>
         <p>
         Consider the sequence <m>1, -2/3, 4/9, -8/27,...</m>
       </p>
@@ -117,7 +117,7 @@
     </ul>
   </p>
       <example>
-      <title>Example: An Sequence with Factorials</title>
+      <title>Example: A Sequence with Factorials</title>
         <p>
         Consider the sequence <m>5/1, 25/2, 125/6, 625/24,...</m>
       </p>
@@ -129,7 +129,7 @@
       Another common type of pattern is a pattern or either even or odd numbers.
     </p>
     <example>
-      <title>Example: Evan and Odd Numbers</title>
+      <title>Example: Even and Odd Numbers</title>
         <p>
         Consider the sequence: <m>1/2, 3/4, 5/6,7/8, 9/10</m>
       </p>
@@ -198,14 +198,7 @@
     </figure>
   
     
-<paragraphs>
-    <title>Reading Check-in</title>
-     
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on sequences.
-    </p>
-  </paragraphs>
-  
+ 
 </subsection>
 
   <subsection xml:id="subsec-limits-of-sequences">
@@ -310,7 +303,7 @@
         </p>
         <p>
           The sequence is clearly bounded by -1 and 1. However, there is no way to find the limit at infinity since the sequence continues to oscillate between -1 and 1 
-          without ever "settling down" a single value.
+          without ever "settling down" to a single value.
         </p>
       </example>
       <example>
@@ -336,14 +329,6 @@
         <video youtube="tHy3TXmZpF0"/>
         
       </figure>
-      <paragraphs>
-    <title>Reading Check-in</title>
-    
-    
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on limits of sequences.
-    </p>
-  </paragraphs>
-  </subsection>
+       </subsection>
   
 </section>

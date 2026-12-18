@@ -90,13 +90,7 @@
       </md>
       This series converges for <m>-1 \lt x \lt 1</m>.
     </p>
-    <paragraphs>
-    <title>Reading Check-in</title>
-     
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on Taylor Series.
-    </p>
-  </paragraphs>
+   
   </subsection>
   <subsection xml:id="subsec-new-taylor-series-from-known-taylor-series">
     <title>Building New Taylor Series from Known Taylor Series.</title>
@@ -149,14 +143,7 @@
       <caption>Taylor Series (29 Minutes)</caption>
       <video youtube="LDBnS4c7YbA"/>
     </figure>
-    <paragraphs>
-    <title>Reading Check-in</title>
     
-    
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on Taylor series.
-    </p>
-  </paragraphs>
   </subsection>
    
 </section>

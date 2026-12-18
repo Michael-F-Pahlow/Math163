@@ -118,12 +118,7 @@
     <caption>Double integral in polar coordinates example 2</caption>
     <video youtube="xmwN1K3nF3I"/>
   </figure>
-<paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on...
-    </p>
-  </paragraphs>
+
 
   </subsection>
   <subsection xml:id="subsec-center-of-mass">
@@ -285,11 +280,6 @@
         </md>
       </p>
     </example>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on applications of double integrals.
-    </p>
-  </paragraphs>
+    
   </subsection>
 </section>

@@ -122,12 +122,7 @@
       <caption>Linear Approximation (10 minutes)</caption>
       <video youtube="hWyCDqjb-6A"/>
     </figure> 
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on tangent planes and linear approximation.
-    </p>
-  </paragraphs>
+    
   </subsection>
  
   <subsection xml:id="subsec-gradient">
@@ -190,12 +185,7 @@
       <caption>Directional Derivative and Gradient (28 minutes)</caption>
       <video youtube="CnVes9TdnPo"/>
     </figure>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on the directional derivative.
-    </p>
-  </paragraphs>
+    
         </subsection>
   <subsection xml:id="subsec-3d-optimization">
     <title>The Second Derivative Test</title>
@@ -330,11 +320,6 @@
     <caption>Second Derivative Test</caption>
     <video youtube="UID893EosM8"/>
   </figure>
-<paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on optimization.
-    </p>
-  </paragraphs>
+
   </subsection>
 </section>

@@ -138,12 +138,7 @@
       <caption>Partial Derivative Examples (18 minutes)</caption>
       <video youtube="RVwcBGzQcT8"/>
     </figure>
-    <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on partial derivatives.
-    </p>
-  </paragraphs>
+    
   </subsection>
   <subsection xml:id="subsec-pd-chain-rule">
     <title>The Chain Rule</title>
@@ -192,11 +187,6 @@
       <caption>Partial Derivative Examples (21 minutes)</caption>
       <video youtube="XipB_uEexF0"/>
     </figure>
-      <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on the chain rule.
-    </p>
-  </paragraphs>
+      
   </subsection>
 </section>

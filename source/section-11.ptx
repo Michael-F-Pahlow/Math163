@@ -135,11 +135,6 @@
         Which means that <m>\mathbf{r}(c)</m> exists, i.e. <m>c</m> is in the domain of <m>\mathbf{r}</m>. Also the limit must exist and finally the limit equals the 
         function-value.
       </p>
-      <paragraphs>
-    <title>Reading Check-in</title>
-    <p>
-      Check our WAMAP course page for a few questions that go along with today's reading on vector-valued functions.
-    </p>
-  </paragraphs>
+      
   </subsection>
 </section>
